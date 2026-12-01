@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://classroomtimer.co.uk/sitemap.xml
